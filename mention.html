@@ -1,158 +1,165 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="description" content="Ludovic - Rénovateur intérieur et extérieur">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ludovic - Rénovateur intérieur et extérieur</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=News+Cycle:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
-    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
-    <link rel="shortcut icon" href="img/logo ludo.png" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentions légales — Ludovic Lemaire</title>
+  <meta name="description" content="Mentions légales du site de Ludovic Lemaire, rénovateur intérieur et extérieur.">
+  <meta name="theme-color" content="#faf7f2">
+  <meta name="robots" content="noindex">
 
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="assets/js/header.js" defer></script>
+  <script src="assets/js/reveal.js" defer></script>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  </svg>
 
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
 
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Ludovic Lemaire — accueil">
+        <img src="assets/img/logo-ludo-640.webp" alt="" width="40" height="40">
+        <span class="brand__name">Ludovic Lemaire <small>Rénovation</small></span>
+      </a>
 
-    <!----------------------------------           cookie section and contact button             ------------------------------------->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="visually-hidden">Ouvrir le menu</span>
+        <svg class="icon icon--menu" aria-hidden="true"><use href="#icon-menu"/></svg>
+        <svg class="icon icon--close" aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
 
-    <div class="contact-button">
-      <div class="contact-button-contain">
-      <a href="mailto:contact@Ludovic - Rénovateur intérieur et extérieu.com" class="email-button"><i class="fas fa-envelope"></i></a>
+      <nav class="nav" id="site-nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html#services">Services</a></li>
+          <li><a class="nav__link" href="index.html#a-propos">À propos</a></li>
+          <li><a class="nav__link" href="index.html#realisations">Réalisations</a></li>
+          <li><a class="nav__link" href="index.html#conseils">Conseils</a></li>
+        </ul>
+        <a class="btn btn--primary" href="index.html#contact">
+          Demander un devis
+          <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="container container--narrow">
+        <p class="eyebrow" data-reveal>Informations</p>
+        <h1 data-reveal>Mentions légales</h1>
       </div>
-    </div>
-
-    <div class="scroll-up-btn">
-        <i class="fas fa-angle-up"></i>
-    </div>
-
-
-    <!----------------------------------           Navbar section             ------------------------------------->
-
-
-
-    <nav class="navbar">
-        <div class="max-width">
-            <div class="logo"><a href="index.html"><img src="img/logo.png" alt="logo"></a></div>
-            <ul class="menu">
-                <li><a href="./index.html#home" class="menu-btn">Accueil</a></li>
-                <li><a href="./index.html#services" class="menu-btn">Services</a></li>
-                <li><a href="./index.html#apropos" class="menu-btn">A propos</a></li>
-                <li><a href="./index.html#blog" class="menu-btn">Blogs</a></li>
-                <li><a href="./index.html#projet" class="menu-btn">Projets</a></li>
-                <li><a href="./index.html#contaact" class="menu-btn">Contact</a></li>
-            </ul>.
-            <div class="menu-btn">
-                <i class="fas fa-bars"></i>
-            </div>
-        </div>
-    </nav>
-
-
-    
-
-    <section class="mention">
-        <div class="max-width">
-
-            <h1 id="mentitle1"> 1. Éditeur du site </h1>
-
-                <p id="menp1">Le site Ludovic est édité par la société Ludovic SASU, au capital de 250,00 €, immatriculée au Registre du Commerce et des Sociétés sous le numéro 832 999 445, dont le siège social est situé au 100 rue Grande, 77300 Fontainebleau, France.
-            
-                Directeur de la publication : Ludovic Lemaire
-                Email : contact@Ludovic.com</p>
-        
-            <h1 id="mentitle2">2. Hébergement du site </h1>
-        
-                <p  id="menp2">Le site est hébergé par OVH.
-                Adresse : 2, rue Kellermann, 59100 Roubaix.
-                Site web : https://www.ovhcloud.com/fr/
-                Contact : 1007 (numéro de téléphone)</p>
-            
-            <h1 id="mentitle3">3. Propriété intellectuelle </h1>
-        
-                <p id="menp3">Tout le contenu présent sur le site Ludovic, incluant, de manière non limitative, les graphismes, images, textes, vidéos, logos et icônes, ainsi que leur mise en forme, 
-                sont la propriété exclusive de Ludovic SASU, à l’exception des marques, logos ou contenus appartenant à d’autres sociétés partenaires ou auteurs. 
-                Toute reproduction, distribution, modification, adaptation, retransmission ou publication, même partielle, de ces différents éléments est strictement 
-                interdite sans l'accord écrit de Ludovic SASU.</p>
-
-            <h1 id="mentitle4">4. Données personnelles </h1>
-        
-                <p id="menp4">Les informations recueillies à partir des formulaires présents sur le site font l’objet d’un traitement informatique destiné à Ludovic SASU afin de répondre aux demandes des utilisateurs.
-            
-                Responsable du traitement des données : Hassan Lotfi
-                Les données collectées via le formulaire sont directement envoyées par email au propriétaire du site.
-            
-                Conformément à la loi « informatique et libertés » du 6 janvier 1978 modifiée et au Règlement Général sur la Protection des Données (RGPD), 
-                vous bénéficiez d'un droit d'accès, de rectification, de suppression et d'opposition au traitement de vos données personnelles. 
-                Pour exercer ce droit, veuillez contacter contact@Ludovic.com. </p>
-
-            <h1 id="mentitle5">5. Cookies</h1>
-            
-                <p id="menp5">Le site Ludovic peut collecter des informations via l’utilisation de cookies. Ces cookies ont pour but de faciliter la navigation sur le site et 
-                de permettre certaines fonctionnalités. En poursuivant votre navigation sur ce site, vous acceptez l’utilisation des cookies.</p>
-
-            <h1 id="mentitle6">6. Utilisation du site</h1>
-        
-                <p id="menp6">L’utilisateur du site Ludovic s’engage à respecter les lois en vigueur et à ne pas porter atteinte aux droits de propriété intellectuelle ou à 
-                d’autres droits de la société ou de tiers.</p>
-
-            <h1 id="mentitle7">7. Responsabilité</h1>
-        
-                <p id="menp7">Ludovic SASU ne peut être tenue responsable en cas de dysfonctionnement du site ou de la perte de données liées à l'utilisation de ce dernier.</p>
-        </div>
-
-
     </section>
 
-    <!---------------------------------------------------------------- footer section start --------------------------------------------------------------------->
+    <article class="prose">
+      <div class="container container--narrow">
+        <section id="editeur">
+          <h2>1. Éditeur du site</h2>
+          <p>Le site Ludovic est édité par la société Ludovic SASU, au capital de 250,00 €, immatriculée au Registre du Commerce et des Sociétés sous le numéro 832 999 445, dont le siège social est situé au 100 rue Grande, 77300 Fontainebleau, France.</p>
+          <p>Directeur de la publication : Ludovic Lemaire<br>
+             E-mail : <a href="mailto:contact@ludovic.com">contact@ludovic.com</a></p>
+        </section>
 
+        <section id="hebergement">
+          <h2>2. Hébergement du site</h2>
+          <p>Le site est hébergé par OVH.<br>
+             Adresse : 2, rue Kellermann, 59100 Roubaix.<br>
+             Site web : <a href="https://www.ovhcloud.com/fr/" target="_blank" rel="noopener">www.ovhcloud.com/fr</a><br>
+             Contact : 1007 (numéro de téléphone)</p>
+        </section>
 
+        <section id="propriete">
+          <h2>3. Propriété intellectuelle</h2>
+          <p>Tout le contenu présent sur le site Ludovic, incluant, de manière non limitative, les graphismes, images, textes, vidéos, logos et icônes, ainsi que leur mise en forme, sont la propriété exclusive de Ludovic SASU, à l'exception des marques, logos ou contenus appartenant à d'autres sociétés partenaires ou auteurs.</p>
+          <p>Toute reproduction, distribution, modification, adaptation, retransmission ou publication, même partielle, de ces différents éléments est strictement interdite sans l'accord écrit de Ludovic SASU.</p>
+        </section>
 
+        <section id="donnees">
+          <h2>4. Données personnelles</h2>
+          <p>Les informations recueillies à partir des formulaires présents sur le site font l'objet d'un traitement informatique destiné à Ludovic SASU afin de répondre aux demandes des utilisateurs.</p>
+          <p>Responsable du traitement des données : Ludovic Lemaire.<br>
+             Les données collectées via le formulaire sont directement envoyées par e-mail au propriétaire du site.</p>
+          <p>Conformément à la loi « Informatique et Libertés » du 6 janvier 1978 modifiée et au Règlement Général sur la Protection des Données (RGPD), vous bénéficiez d'un droit d'accès, de rectification, de suppression et d'opposition au traitement de vos données personnelles. Pour exercer ce droit, veuillez contacter <a href="mailto:contact@ludovic.com">contact@ludovic.com</a>.</p>
+        </section>
 
+        <section id="cookies">
+          <h2>5. Cookies</h2>
+          <p>Le site Ludovic peut collecter des informations via l'utilisation de cookies. Ces cookies ont pour but de faciliter la navigation sur le site et de permettre certaines fonctionnalités. En poursuivant votre navigation sur ce site, vous acceptez l'utilisation des cookies.</p>
+        </section>
 
-    <footer class="footer">
-        <div class="containeer">
-            <div class="row">
-                <div class="footer-col">
-                    <div class="img"><img src="img/logo.png" alt="logo"></div>
-                    <p id="foo1"></p> </br> </br> 
-                    <div class="social-links">
-                        <a href="https://fr.linkedin.com/company/Ludovic"><i class="fab fa-linkedin-in"></i></a>
-                    </div>
-                </div>
-                <div class="footer-col">
-                    <h4 id="footitle1">Menu</h4>
-                    <ul class="menu">
-                        <li><a href="index.html#home"><i class="fas fa-home"></i> Accueil</a></li>
-                        <li><a href="index.html#apropos" >A propos</a></li>
-                        <li><a href="index.html#blog" >Blog</a></li>
-                        <li><a href="index.html#projet" >Projets</a></li>
-                        <li><a href="index.html#services" >Services</a></li>
-                        <li><a href="index.html#contact" >Contact</a></li>
-                   </ul>
-                </div>
-                <div class="footer-col">
-                    <h4 id="footitle2">Liens importants</h4>
-                    <ul>
-                        <li><a href="mention.html" id="foo2">Mention légale</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4 id="footitle3"> Copyright 2025</h4>
-                    <p>LUDOVIC LEMAIRE</p>
-                </div>
-            </div>
+        <section id="utilisation">
+          <h2>6. Utilisation du site</h2>
+          <p>L'utilisateur du site Ludovic s'engage à respecter les lois en vigueur et à ne pas porter atteinte aux droits de propriété intellectuelle ou à d'autres droits de la société ou de tiers.</p>
+        </section>
+
+        <section id="responsabilite">
+          <h2>7. Responsabilité</h2>
+          <p>Ludovic SASU ne peut être tenue responsable en cas de dysfonctionnement du site ou de la perte de données liées à l'utilisation de ce dernier.</p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img src="assets/img/logo-ludo-640.webp" alt="" width="40" height="40">
+            <span class="brand__name">Ludovic Lemaire <small>Rénovation</small></span>
+          </a>
+          <p class="site-footer__about">Aménagement de combles, rénovation intérieure et extérieure à Paris.</p>
         </div>
-   </footer>
+        <div>
+          <h3>Navigation</h3>
+          <ul role="list">
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#a-propos">À propos</a></li>
+            <li><a href="index.html#realisations">Réalisations</a></li>
+            <li><a href="index.html#conseils">Conseils</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul role="list">
+            <li><a href="mailto:contact@ludovic.com"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg> contact@ludovic.com</a></li>
+            <li><a href="https://fr.linkedin.com/company/Ludovic" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg> LinkedIn</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Informations</h3>
+          <ul role="list">
+            <li><a href="mention.html" aria-current="page">Mentions légales</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2025</span> Ludovic Lemaire. Tous droits réservés.</p>
+        <p>Rénovation intérieure &amp; extérieure</p>
+      </div>
+    </div>
+  </footer>
 
-
-    <script src="script.js"></script>
-
+  <button class="back-to-top" type="button" data-back-to-top>
+    <span class="visually-hidden">Revenir en haut de la page</span>
+    <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg>
+  </button>
 </body>
 </html>

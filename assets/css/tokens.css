@@ -1,0 +1,93 @@
+/* ==========================================================================
+   Design tokens — toutes les valeurs de design du site sont centralisées ici.
+   Pour changer l'identité visuelle (couleurs, typo, arrondis…), modifiez
+   uniquement ce fichier.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../fonts/fraunces-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url("../fonts/fraunces-latin-wght-italic.woff2") format("woff2-variations");
+}
+
+:root {
+  /* Couleurs — palette chaude inspirée du logo (sable / laiton) */
+  --color-bg: #faf7f2;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f3ede3;
+  --color-ink: #1f1c18;
+  --color-ink-soft: #3a352e;
+  --color-muted: #6b645a;
+  --color-border: #e8e0d3;
+
+  --color-accent: #c8ad7f;          /* couleur du logo */
+  --color-accent-strong: #8c6a3a;   /* version contrastée pour le texte */
+  --color-accent-soft: #f1e7d6;
+
+  --color-dark: #1f1c18;
+  --color-dark-soft: #2b2722;
+  --color-on-dark: #f5f0e8;
+  --color-on-dark-muted: #b8ae9f;
+
+  --color-success: #2f7a4f;
+  --color-error: #b3402e;
+
+  /* Typographie */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.9375rem;
+  --fs-base: 1.0625rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: clamp(1.5rem, 1.2rem + 1vw, 1.875rem);
+  --fs-2xl: clamp(2rem, 1.5rem + 2vw, 3rem);
+  --fs-3xl: clamp(2.5rem, 1.6rem + 3.6vw, 4.5rem);
+
+  /* Espacements */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-section: clamp(4.5rem, 3rem + 6vw, 8rem);
+
+  /* Formes & effets */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgb(31 28 24 / 0.06), 0 2px 8px rgb(31 28 24 / 0.04);
+  --shadow-md: 0 4px 12px rgb(31 28 24 / 0.06), 0 16px 40px rgb(31 28 24 / 0.08);
+  --shadow-lg: 0 24px 60px rgb(31 28 24 / 0.18);
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration: 0.35s;
+
+  /* Mise en page */
+  --container: 1200px;
+  --container-narrow: 760px;
+  --header-height: 76px;
+}

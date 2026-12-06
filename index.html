@@ -1,445 +1,566 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="description" content="Ludovic - Rénovateur intérieur et extérieur">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ludovic Lemaire - Rénovateur intérieur et extérieur</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=News+Cycle:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
-    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.11/typed.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
-    <link rel="shortcut icon" href="img/logo ludo.png" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ludovic Lemaire — Rénovation intérieure et extérieure à Paris</title>
+  <meta name="description" content="Ludovic Lemaire, rénovateur à Paris : aménagement de combles, rénovation intérieure et extérieure. Un accompagnement sur-mesure, de l'idée à la finition.">
+  <meta name="theme-color" content="#faf7f2">
 
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Ludovic Lemaire — Rénovation intérieure et extérieure">
+  <meta property="og:description" content="Aménagement de combles, rénovation intérieure et extérieure à Paris.">
+  <meta property="og:image" content="assets/img/renov5-1280.webp">
+
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+
+  <!-- Active les animations uniquement si JavaScript est disponible -->
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="assets/js/header.js" defer></script>
+  <script src="assets/js/reveal.js" defer></script>
+  <script src="assets/js/typing.js" defer></script>
+  <script src="assets/js/tabs.js" defer></script>
+  <script src="assets/js/dialogs.js" defer></script>
+  <script src="assets/js/contact-form.js" defer></script>
+  <script src="assets/js/cookie-notice.js" defer></script>
 </head>
 <body>
+  <!-- Icônes SVG (réutilisées via <use href="#icon-...">) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="icon-roof" viewBox="0 0 24 24"><path d="M2 20 12 4l10 16"/><path d="M7 20v-5h10v5"/></symbol>
+    <symbol id="icon-sofa" viewBox="0 0 24 24"><path d="M20 9V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v2"/><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H6v-2a2 2 0 0 0-4 0Z"/><path d="M4 18v2M20 18v2"/></symbol>
+    <symbol id="icon-tree" viewBox="0 0 24 24"><path d="M12 22v-6"/><path d="M12 3 5 16h14Z"/></symbol>
+    <symbol id="icon-ruler" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
+  </svg>
 
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
 
+  <!-- ================= En-tête ================= -->
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="#accueil" aria-label="Ludovic Lemaire — accueil">
+        <img src="assets/img/logo-ludo-640.webp" alt="" width="40" height="40">
+        <span class="brand__name">Ludovic Lemaire <small>Rénovation</small></span>
+      </a>
 
-    <!----------------------------------           cookie section and contact button             ------------------------------------->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="visually-hidden">Ouvrir le menu</span>
+        <svg class="icon icon--menu" aria-hidden="true"><use href="#icon-menu"/></svg>
+        <svg class="icon icon--close" aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
 
-    <section class="cook" id="cookie-banner">
-        <div class="bandeau">
-            <div class="band-t">
-                Nous utilisons des cookies pour une expérience utilisateur de meilleure qualité. Il faut accepter ci-dessous pour continuer sur notre site. 
-            </div>
-            <div class="band-button">
-                <button id="accept-cookies">Accepter</button>
-                <a href="mention.html"><button>Plus d'informations ici</button></a>
-            </div>
-        </div>
-    </section>
-
-    <div class="contact-button">
-      <div class="contact-button-contain">
-        <a href="mailto:contact@ludovic.com" class="email-button" style="display: flex; gap: 10px; transition: all e
-         ease .9s;"><i class="fas fa-envelope"></i><p> Contact par mail</p></a>
-      </div>
+      <nav class="nav" id="site-nav" aria-label="Navigation principale">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#services">Services</a></li>
+          <li><a class="nav__link" href="#a-propos">À propos</a></li>
+          <li><a class="nav__link" href="#realisations">Réalisations</a></li>
+          <li><a class="nav__link" href="#conseils">Conseils</a></li>
+        </ul>
+        <a class="btn btn--primary" href="#contact">
+          Demander un devis
+          <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+        </a>
+      </nav>
     </div>
+  </header>
 
-    <div class="scroll-up-btn">
-        <i class="fas fa-angle-up"></i>
-    </div>
+  <main id="contenu">
 
-
-    <!----------------------------------           Navbar section             ------------------------------------->
-
-
-
-    <nav class="navbar">
-        <div class="max-width">
-            <div class="logo"><a href="index.html"><img src="img/logo.png" alt="logo"></a></div>
-            <ul class="menu">
-                <li><a href="#home" class="menu-btn">Accueil</a></li>
-                <li><a href="#services" class="menu-btn">Services</a></li>
-                <li><a href="#apropos" class="menu-btn">A propos</a></li>
-                <li><a href="#blog" class="menu-btn">Blogs</a></li>
-                <li><a href="#projet" class="menu-btn">Projets</a></li>
-                <li><a href="#contaact" class="menu-btn">Contact</a></li>
-            </ul>
-            <div class="menu-btn">
-                <i class="fas fa-bars"></i>
-            </div>
-        </div>
-    </nav>
-
-
-
-
-    <!----------------------------------           home section start             ------------------------------------->
-
-
-
-    
-    <section class="home" id="home">
-        <div class="max-width">
-            <div class="home-content">
-                <div class="text-1" id="welcome">Bienvenue sur le site de </div>
-                <div class="text-2">LUDOVIC LEMAIRE</div> 
-                <div class="text-3" id="expert">Nous sommes experts en</div></br>
-                <div><span class="typing"></span></div>
-                <a href="#contaact" id="contacten" class="contaact-btn">Contactez-nous</a>
-            </div>
-        </div>
-    </section>
-
-
-
-    <!----------------------------------           home section start             ------------------------------------->
-
-
-
-
-    <section class="home-section" id="services">
-      <div class="serv-content">
-        <div class="left">
-          <img class="left-image1" src="img/Renov1.jpg" alt="image-renov">
-          <img class="left-image2" src="img/19.png" alt="image-renov">
-          <div class="l-text">
-            <h4>Aménagement de Combles</h4>
-            <ul>
-              <li><p><span>01.</span> Transformation de charpente : optimise l’espace sous toiture en renforçant sa structure pour un aménagement sécurisé.</p></li>
-              <li><p><span>02.</span> Pose de velux, apporte la lumière naturelle et une ventilation aux combles, tout en améliorant le confort et l’esthétique de l’espace.</p></li>
-              <li><p><span>03.</span> Rose plancher OSB : offre une solution robuste, économique et facile à installer pour l’aménagement des combles.</p></li>
-              <li><p><span>04.</span> Isolation : essentiel pour améliorer le confort thermique et acoustique d’un espace tout en réduisant les consommations énergétiques.</p></li>
-              <li><p><span>05.</span> Placo : est une solution polyvalente et pratique pour l’aménagement intérieur, offrant une finition lisse et une bonne isolation thermique et acoustique.</p></li>
-              <li><p><span>06.</span> Enduit : permet de lisser, protéger et embellir les surfaces, tout en assurant une finition esthétique et durable.</p></li>
-              <li><p><span>07.</span> Peinture : solution simple et efficace pour personnaliser, protéger et embellir les surfaces intérieures et extérieures.</p></li>
-              <li><p><span>08.</span> Revêtement de sol : parquet, carrelage, linoléum ou troquette, offre à la fois esthétique, durabilité et praticité pour chaque espace de votre maison.</p></li>
-              <li><p><span>09.</span> Pose d’un escalier allie fonctionnalité et esthétique, offrant un accès sécurisé et élégant entre les différents niveaux de votre habitation.</p></li>
-            </ul>
+    <!-- ================= Accueil ================= -->
+    <section class="hero" id="accueil">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow" data-reveal>Rénovation intérieure &amp; extérieure · Paris</p>
+          <h1 data-reveal style="--reveal-delay:.1s">Donnons une <em>nouvelle vie</em> à votre maison.</h1>
+          <p class="hero__lead" data-reveal style="--reveal-delay:.2s">
+            Ludovic Lemaire transforme vos combles, votre intérieur et votre extérieur avec passion
+            et exigence — de la première idée jusqu'à la dernière finition.
+          </p>
+          <p class="hero__typing" data-reveal style="--reveal-delay:.25s">
+            Experts en
+            <span class="typing" data-typing='["aménagement de combles", "rénovation intérieure", "rénovation extérieure"]'>aménagement de combles</span>
+          </p>
+          <div class="hero__actions" data-reveal style="--reveal-delay:.3s">
+            <a class="btn btn--primary" href="#contact">
+              Parlons de votre projet
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#realisations">Voir nos réalisations</a>
           </div>
+          <ul class="hero__trust" data-reveal style="--reveal-delay:.4s">
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg> Rénovation sur-mesure</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg> Travail soigné</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg> Dedans comme dehors</li>
+          </ul>
         </div>
-        <div class="left items">
-          <img class="left-image1" src="img/16.png" alt="image-renov">
-          <img class="left-image2" src="img/17.png" alt="image-renov">
-          <div class="l-text">
-            <h4>Aménagement, rénovation intérieure</h4>
-            <ul>
-              <li><p><span>01.</span> Placo faux plafonds : permet d'améliorer l'esthétique, l'isolation et l'acoustique d'une pièce, tout en dissimulant câblages et imperfections.</p></li>
-              <li><p><span>02.</span> Rénovation intérieur enduits : permet de redonner une nouvelle vie à vos murs et plafonds, en offrant une finition lisse et esthétique tout en améliorant l’isolation.</p></li>
-              <li><p><span>03.</span> Créations de salle de bain : transforme un espace fonctionnel en un lieu de détente et de bien-être, en alliant design, confort et praticité.</p></li>
-              <li><p><span>04.</span> Plomberie - Chauffage : essentiels pour garantir le confort de votre maison, en assurant une installation efficace, sécurisée et adaptée à vos besoins en eau et en chaleur.</p></li>
-              <li><p><span>05.</span> Électricité : élément clé pour le bon fonctionnement de votre habitation, assurant sécurité, confort et performance énergétique grâce à des installations fiables et conformes aux normes.</p></li>
-              <li><p><span>06.</span> Revêtement sol : le parquet, le carrelage, le linoléum ou la moquette, offrent à la fois esthétisme, confort et durabilité, tout en s’adaptant à vos besoins et à chaque pièce de la maison.</p></li>
-              <li><p><span>08.</span> Revêtements muraux : la faïence, le parement pierre, la toile ou le papier peint, apportent texture, style et caractère à vos murs, tout en améliorant l’esthétique et la durabilité de vos espaces.</p></li>
-              <li><p><span>09.</span> Création de cuisine sur mesure : transforme cet espace fonctionnel en un lieu de vie convivial, alliant design, ergonomie et équipements adaptés à vos besoins.</p></li>
-              <li><p><span>10.</span> Menuiseries : les fenêtres, portes d’entrée, portes de garage et baies vitrées, jouent un rôle essentiel dans l’esthétique, la sécurité et l’isolation de votre habitat, tout en apportant lumière et confort.</p></li>
-            </ul>
-          </div>
-        </div>
-        <div class="left">
-          <img class="left-image1" src="img/14.png" alt="image-renov">
-          <img class="left-image2" src="img/15.png" alt="image-renov">
-          <div class="l-text">
-            <h4>Aménagement, rénovation extérieure</h4>
-            <ul>
-              <li><p><span>01.</span>   Création de dalle et terrasse :   offre un espace extérieur fonctionnel et esthétique, adapté à vos besoins de détente ou de réception, tout en garantissant solidité et durabilité.</p></li>
-              <li><p><span>02.</span>  Création appentis :   permet d'ajouter un espace de stockage pratique et sécurisé, tout en optimisant l’utilisation de votre terrain de manière esthétique et fonctionnelle.</p></li>
-              <li><p><span>03.</span>  Charpente :   structure porteuse essentielle d’un bâtiment, garantissant sa solidité et sa stabilité, tout en permettant l'aménagement de combles ou l'ajout d'étages supplémentaires.</p></li>
-              <li><p><span>04.</span>  Couverture :   assure la protection de votre habitation contre les intempéries, en offrant une étanchéité optimale et une isolation thermique, tout en contribuant à l’esthétique du bâtiment.</p></li>
-              <li><p><span>05.</span>  Clôture :   délimite et sécurise votre espace extérieur tout en apportant une touche esthétique, en choisissant parmi divers matériaux adaptés à vos besoins de protection et de décoration.</p></li>
-              <li><p><span>06.</span>  Portaille électrique ou non :   qu'il soit électrique ou manuel, offre sécurité et commodité, tout en apportant une touche de style à l'entrée de votre propriété.</p></li>
-              <li><p><span>06.</span>  Revêtement sol :   le parquet, le carrelage, le linoléum ou la moquette, offrent à la fois esthétisme, confort et durabilité, tout en s’adaptant à vos besoins et à chaque pièce de la maison.</p></li>
-              <li><p><span>08.</span>  Revêtements muraux :   la faïence, le parement pierre, la toile ou le papier peint, apportent texture, style et caractère à vos murs, tout en améliorant l’esthétique et la durabilité de vos espaces.</p></li>
-              <li><p><span>09.</span>  Nettoyage toiture et façade :   permet de préserver l'intégrité de votre maison, en éliminant salissures, mousses et algues, tout en améliorant l’esthétique et la longévité des matériaux.</p></li>
-            </ul>
+
+        <div class="hero__visual" data-reveal style="--reveal-delay:.2s">
+          <img class="hero__image"
+               src="assets/img/renov5-1280.webp"
+               srcset="assets/img/renov5-640.webp 640w, assets/img/renov5-1280.webp 1280w"
+               sizes="(max-width: 960px) 90vw, 45vw"
+               width="1280" height="720"
+               alt="Salon lumineux entièrement rénové avec escalier moderne"
+               fetchpriority="high">
+          <img class="hero__inset"
+               src="assets/img/7-640.webp"
+               width="640" height="480"
+               alt="Pose de plaques de plâtre sur un mur" loading="lazy">
+          <div class="hero__badge">
+            <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#icon-roof"/></svg></span>
+            <span>Du gros œuvre<small>à la finition</small></span>
           </div>
         </div>
       </div>
     </section>
 
-    <div class="hero" id="apropos">
-      <div class="hero-img-box">
-          <img src="img/4.png" alt="hero img">
-      </div>
+    <!-- ================= Services ================= -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Nos services</p>
+          <h2>Un seul interlocuteur pour tous vos travaux</h2>
+          <p>Des combles au jardin, chaque chantier est mené avec le même soin du détail.</p>
+        </div>
 
-      <div class="hero-content">
-        <div class="hero-content-wrapper">
-          <p class="title">Rénovateur Maison</p>
-          <h1 class="name">Ludovic Lemaire</h1>
-          <div class="description">
-            <p class="intro">Comment me décriverai-je ?</p>
-            <ul>
-              <li><span>1 - </span>Passionné par son travail</li>
-              <li><span>2 - </span>Une créativité atypique pour styliser toutes vos imaginations</li>
-              <li><span>3 - </span>Transformer vos combles en espaces de vie, avec expertise et passion</li>
-              <li><span>4 - </span>Votre vision, notre expertise : rénover ensemble, dedans comme dehors.</li>
-              <li><span>5 - </span>Confiez vos rêves à mes mains expertes : rénovation sur-mesure, satisfaction garantie.</li>
-            </ul>
-            <p class="conclusion">"Le seul moyen de faire du bon travail est d'aimer ce que vous faites." Steve Jobs</p>
+        <div class="tabs" data-tabs>
+          <div class="tabs__list" role="tablist" aria-label="Domaines d'intervention">
+            <button class="tabs__tab" role="tab" id="tab-combles" aria-controls="panel-combles" aria-selected="true">
+              <svg class="icon" aria-hidden="true"><use href="#icon-roof"/></svg> Combles
+            </button>
+            <button class="tabs__tab" role="tab" id="tab-interieur" aria-controls="panel-interieur" aria-selected="false" tabindex="-1">
+              <svg class="icon" aria-hidden="true"><use href="#icon-sofa"/></svg> Intérieur
+            </button>
+            <button class="tabs__tab" role="tab" id="tab-exterieur" aria-controls="panel-exterieur" aria-selected="false" tabindex="-1">
+              <svg class="icon" aria-hidden="true"><use href="#icon-tree"/></svg> Extérieur
+            </button>
+          </div>
+
+          <!-- Combles -->
+          <div class="tabs__panel service" role="tabpanel" id="panel-combles" aria-labelledby="tab-combles" tabindex="0">
+            <div class="service__media">
+              <img src="assets/img/renov1-1280.webp" srcset="assets/img/renov1-640.webp 640w, assets/img/renov1-1280.webp 1280w" sizes="(max-width: 960px) 90vw, 40vw" width="1280" height="752" alt="Combles aménagés sous une charpente apparente" loading="lazy">
+              <img src="assets/img/23-640.webp" width="640" height="640" alt="Charpente bois neuve" loading="lazy">
+              <img src="assets/img/chantier-06-640.webp" width="640" height="844" alt="Chambre sous combles terminée avec fenêtre de toit" loading="lazy">
+            </div>
+            <div>
+              <div class="service__intro">
+                <h3>Aménagement de combles</h3>
+                <p>Transformez un grenier inutilisé en une pièce de vie lumineuse, isolée et confortable.</p>
+              </div>
+              <ul class="prestations">
+                <li class="prestation"><h4>Transformation de charpente</h4><p>Optimise l'espace sous toiture en renforçant sa structure pour un aménagement sécurisé.</p></li>
+                <li class="prestation"><h4>Pose de Velux</h4><p>Apporte lumière naturelle et ventilation, tout en améliorant le confort et l'esthétique.</p></li>
+                <li class="prestation"><h4>Plancher OSB</h4><p>Une solution robuste, économique et rapide à installer pour vos combles.</p></li>
+                <li class="prestation"><h4>Isolation</h4><p>Essentielle pour le confort thermique et acoustique, et pour réduire vos consommations.</p></li>
+                <li class="prestation"><h4>Placo</h4><p>Une solution polyvalente offrant une finition lisse et une bonne isolation.</p></li>
+                <li class="prestation"><h4>Enduit</h4><p>Lisse, protège et embellit les surfaces pour une finition durable.</p></li>
+                <li class="prestation"><h4>Peinture</h4><p>Personnalise, protège et embellit vos surfaces intérieures et extérieures.</p></li>
+                <li class="prestation"><h4>Revêtement de sol</h4><p>Parquet, carrelage, linoléum ou moquette : esthétique, durabilité et praticité.</p></li>
+                <li class="prestation"><h4>Pose d'escalier</h4><p>Un accès sûr et élégant entre les différents niveaux de votre habitation.</p></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Intérieur -->
+          <div class="tabs__panel service" role="tabpanel" id="panel-interieur" aria-labelledby="tab-interieur" tabindex="0" hidden>
+            <div class="service__media">
+              <img src="assets/img/aa-1280.webp" srcset="assets/img/aa-640.webp 640w, assets/img/aa-1280.webp 890w" sizes="(max-width: 960px) 90vw, 40vw" width="890" height="890" alt="Cuisine moderne avec îlot central" loading="lazy">
+              <img src="assets/img/17-640.webp" width="640" height="640" alt="Peinture d'un mur intérieur au rouleau" loading="lazy">
+              <img src="assets/img/20-640.webp" width="640" height="640" alt="Pièce rénovée avec parquet clair" loading="lazy">
+            </div>
+            <div>
+              <div class="service__intro">
+                <h3>Aménagement &amp; rénovation intérieure</h3>
+                <p>Repensez votre intérieur pour qu'il soit plus beau, plus pratique et plus confortable au quotidien.</p>
+              </div>
+              <ul class="prestations">
+                <li class="prestation"><h4>Faux plafonds en placo</h4><p>Améliorent l'esthétique, l'isolation et l'acoustique tout en dissimulant câbles et imperfections.</p></li>
+                <li class="prestation"><h4>Enduits</h4><p>Redonnent vie à vos murs et plafonds avec une finition lisse et soignée.</p></li>
+                <li class="prestation"><h4>Salle de bain</h4><p>Un espace de détente et de bien-être alliant design, confort et praticité.</p></li>
+                <li class="prestation"><h4>Plomberie &amp; chauffage</h4><p>Des installations efficaces, sûres et adaptées à vos besoins en eau et en chaleur.</p></li>
+                <li class="prestation"><h4>Électricité</h4><p>Sécurité, confort et performance énergétique, avec des installations conformes aux normes.</p></li>
+                <li class="prestation"><h4>Revêtement de sol</h4><p>Parquet, carrelage, linoléum ou moquette, adaptés à chaque pièce de la maison.</p></li>
+                <li class="prestation"><h4>Revêtements muraux</h4><p>Faïence, parement pierre, toile ou papier peint pour donner du caractère à vos murs.</p></li>
+                <li class="prestation"><h4>Cuisine sur mesure</h4><p>Un lieu de vie convivial alliant design, ergonomie et équipements adaptés.</p></li>
+                <li class="prestation"><h4>Menuiseries</h4><p>Fenêtres, portes, portes de garage et baies vitrées : lumière, sécurité et isolation.</p></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Extérieur -->
+          <div class="tabs__panel service" role="tabpanel" id="panel-exterieur" aria-labelledby="tab-exterieur" tabindex="0" hidden>
+            <div class="service__media">
+              <img src="assets/img/22-1280.webp" srcset="assets/img/22-640.webp 640w, assets/img/22-1280.webp 890w" sizes="(max-width: 960px) 90vw, 40vw" width="890" height="890" alt="Maison en rénovation sous échafaudage" loading="lazy">
+              <img src="assets/img/21-640.webp" width="640" height="640" alt="Extension d'une maison en cours de travaux" loading="lazy">
+              <img src="assets/img/chantier-13-640.webp" width="640" height="853" alt="Muret extérieur en cours de réalisation" loading="lazy">
+            </div>
+            <div>
+              <div class="service__intro">
+                <h3>Aménagement &amp; rénovation extérieure</h3>
+                <p>Protégez et valorisez votre maison, et profitez pleinement de vos espaces extérieurs.</p>
+              </div>
+              <ul class="prestations">
+                <li class="prestation"><h4>Dalle &amp; terrasse</h4><p>Un espace extérieur fonctionnel et esthétique, solide et durable.</p></li>
+                <li class="prestation"><h4>Appentis</h4><p>Un espace de stockage pratique et sécurisé qui optimise votre terrain.</p></li>
+                <li class="prestation"><h4>Charpente</h4><p>La structure porteuse qui garantit solidité et stabilité, et permet d'agrandir.</p></li>
+                <li class="prestation"><h4>Couverture</h4><p>Protège des intempéries avec une étanchéité optimale et une bonne isolation.</p></li>
+                <li class="prestation"><h4>Clôture</h4><p>Délimite et sécurise votre extérieur, dans le matériau de votre choix.</p></li>
+                <li class="prestation"><h4>Portail électrique ou manuel</h4><p>Sécurité et commodité, avec une touche de style à l'entrée de votre propriété.</p></li>
+                <li class="prestation"><h4>Revêtement de sol</h4><p>Des revêtements adaptés à l'extérieur, esthétiques et résistants.</p></li>
+                <li class="prestation"><h4>Revêtements muraux</h4><p>Parement pierre et finitions qui apportent texture, style et durabilité.</p></li>
+                <li class="prestation"><h4>Nettoyage toiture &amp; façade</h4><p>Élimine salissures, mousses et algues pour préserver et embellir votre maison.</p></li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-      
-
-
-
-   <!----------------------------------           blogs section start             ------------------------------------->
-
-
-    <section class="article-mobile" id="blog">
-      <div class="am-slide">
-          <input type="radio" name="am-slide" id="a1" checked>
-          <label for="a1" class="am-slider">
-              <div class="am-line">
-                  <div class="am-description">
-                      <h4 id="arttit1m">Pourquoi ne pas transformer votre grenier en un espace de vie supplémentaire ?</h4>
-                      <p id="arttex1m">L'aménagement des combles est une solution idéale pour agrandir votre maison sans avoir 
-                        à déménager. En transformant cet espace souvent sous-utilisé, vous pouvez créer une nouvelle pièce à vivre, 
-                        une chambre supplémentaire, un bureau ou même une salle de jeux. Non seulement cela ajoute de la valeur à votre propriété, 
-                        mais cela vous offre également un confort accru et une meilleure utilisation de l'espace disponible. 
-                        Découvrez comment nos experts peuvent vous aider à réaliser ce projet et à optimiser chaque mètre carré de votre grenier.</p>
-                  </div>
-                  <div class="icon"><svg width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M 30 10 L 70 50 L 30 90" stroke="var(--third-color)" stroke-width="5" fill="transparent" />
-                  </svg></div>
-              </div>
-          </label>
-          <input type="radio" name="am-slide" id="a2" >
-          <label for="a2" class="am-slider">
-              <div class="am-line">
-                  <div class="am-description">
-                      <h4 id="arttit2m">Comment maximiser l'espace de vos combles tout en respectant votre budget ?</h4>
-                      <p id="arttex2m">Aménager vos combles peut sembler un défi, mais avec une planification minutieuse et des solutions adaptées, c'est tout à fait réalisable. En choisissant des matériaux de qualité et en optimisant l'agencement, vous pouvez créer un espace fonctionnel et esthétique sans dépasser votre budget. Nos conseils d'experts vous guideront à chaque étape, de la conception à la réalisation, pour que votre projet d'aménagement de combles soit une réussite. Imaginez transformer votre grenier poussiéreux en un havre de paix lumineux et accueillant.</p>
-                  </div>
-                  <div class="icon"><svg width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M 30 10 L 70 50 L 30 90" stroke="var(--third-color)" stroke-width="5" fill="transparent" />
-                  </svg></div>
-              </div>
-          </label>
-          <input type="radio" name="am-slide" id="a3" >
-          <label for="a3" class="am-slider">
-              <div class="am-line">
-                  <div class="am-description">
-                      <h4 id="arttit3m">Comment transformer votre intérieur en un espace moderne et fonctionnel ?</h4>
-                      <p id="arttex3m">La rénovation intérieure est bien plus qu'un simple changement de décoration ; c'est l'occasion de repenser entièrement votre espace de vie. En modernisant votre intérieur, vous pouvez non seulement améliorer l'esthétique de votre maison, mais aussi optimiser son fonctionnement. Que ce soit par l'ajout de nouvelles pièces, l'amélioration de l'éclairage ou la mise en place de solutions de rangement intelligentes, chaque détail compte. Nos experts en rénovation vous accompagnent pour transformer vos idées en réalité, tout en respectant votre budget et vos attentes. Découvrez comment un intérieur bien pensé peut transformer votre quotidien.</p>
-                  </div>
-                  <div class="icon"><svg width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M 30 10 L 70 50 L 30 90" stroke="var(--third-color)" stroke-width="5" fill="transparent" />
-                  </svg></div>
-              </div>
-          </label>
-          <input type="radio" name="am-slide" id="a4" >
-          <label for="a4" class="am-slider">
-              <div class="am-line">
-                  <div class="am-description">
-                      <h4 id="arttit4m">Pourquoi la rénovation intérieure est-elle essentielle pour valoriser votre maison ?</h4>
-                      <p id="arttex4m">La rénovation intérieure ne se limite pas à l'amélioration de l'apparence de votre maison ; elle contribue également à augmenter sa valeur. En modernisant votre intérieur, vous pouvez non seulement rendre votre espace de vie plus agréable et fonctionnel, mais aussi attirer de potentiels acheteurs si vous envisagez de vendre. Des matériaux de qualité, une conception bien pensée et des finitions soignées sont autant d'éléments qui feront la différence. Nos experts en rénovation vous guident à chaque étape, de la planification à la réalisation, pour garantir un résultat qui dépasse vos attentes. Imaginez transformer votre maison en un véritable bijou, où chaque pièce raconte une histoire et reflète votre style unique.</p>
-                  </div>
-                  <div class="icon"><svg width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M 30 10 L 70 50 L 30 90" stroke="var(--third-color)" stroke-width="5" fill="transparent" />
-                  </svg></div>
-              </div>
-          </label>
-          <input type="radio" name="am-slide" id="a5" >
-          <label for="a5" class="am-slider">
-              <div class="am-line">
-                  <div class="am-description">
-                      <h4 id="arttit5m">Comment transformer votre jardin en un véritable havre de paix ?</h4>
-                      <p id="arttex5m">L'aménagement extérieur est l'occasion de créer un espace de vie supplémentaire qui reflète votre style et vos besoins. En transformant votre jardin, vous pouvez non seulement améliorer l'esthétique de votre propriété, mais aussi créer un lieu de détente et de convivialité. Que ce soit par l'ajout de terrasses, de pergolas, de plantations ou d'éclairages extérieurs, chaque élément contribue à l'harmonie de votre espace. Nos experts en aménagement extérieur vous accompagnent pour réaliser vos projets, en respectant votre budget et vos envies. Découvrez comment un jardin bien pensé peut transformer votre quotidien et devenir une véritable extension de votre maison.</p>
-                  </div>
-                  <div class="icon"><svg width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M 30 10 L 70 50 L 30 90" stroke="var(--third-color)" stroke-width="5" fill="transparent" />
-                  </svg></div>
-              </div>
-          </label>
-          <input type="radio" name="am-slide" id="a6" >
-          <label for="a6" class="am-slider">
-              <div class="am-line">
-                  <div class="am-description">
-                      <h4 id="arttit6m">Pourquoi la rénovation extérieure est-elle essentielle pour valoriser votre propriété ?</h4>
-                      <p id="arttex6m">La rénovation extérieure ne se limite pas à l'amélioration de l'apparence de votre maison ; elle contribue également à augmenter sa valeur. En modernisant votre extérieur, vous pouvez non seulement rendre votre propriété plus attrayante, mais aussi attirer de potentiels acheteurs si vous envisagez de vendre. Des matériaux de qualité, une conception bien pensée et des finitions soignées sont autant d'éléments qui feront la différence. Nos experts en rénovation extérieure vous guident à chaque étape, de la planification à la réalisation, pour garantir un résultat qui dépasse vos attentes. Imaginez transformer votre extérieur en un véritable écrin de verdure, où chaque détail est pensé pour votre confort et votre plaisir.</p>
-                  </div>
-                  <div class="icon"><svg width="50" height="50" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M 30 10 L 70 50 L 30 90" stroke="var(--third-color)" stroke-width="5" fill="transparent" />
-                  </svg></div>
-              </div>
-          </label>
-      </div>      
     </section>
 
-     <div class="service-ancrage" id="projet">
-
+    <!-- ================= À propos ================= -->
+    <section class="section section--dark" id="a-propos">
+      <div class="container about">
+        <div class="about__media" data-reveal>
+          <img src="assets/img/4-1280.webp" srcset="assets/img/4-640.webp 640w, assets/img/4-1280.webp 1200w" sizes="(max-width: 860px) 90vw, 45vw" width="1200" height="900" alt="Artisan posant un revêtement de sol" loading="lazy">
+        </div>
+        <div data-reveal style="--reveal-delay:.15s">
+          <p class="eyebrow">À propos</p>
+          <h2>Ludovic Lemaire</h2>
+          <p class="about__role">Rénovateur de maisons, dedans comme dehors</p>
+          <ul class="about__values">
+            <li><span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#icon-heart"/></svg></span><span>Passionné par son métier et attentif à chaque détail.</span></li>
+            <li><span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg></span><span>Une créativité atypique pour donner forme à toutes vos idées.</span></li>
+            <li><span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#icon-roof"/></svg></span><span>Transformer vos combles en espaces de vie, avec expertise et passion.</span></li>
+            <li><span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#icon-ruler"/></svg></span><span>Votre vision, notre expertise : rénover ensemble, dedans comme dehors.</span></li>
+            <li><span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg></span><span>Une rénovation sur-mesure, avec votre satisfaction pour objectif.</span></li>
+          </ul>
+          <blockquote class="quote">
+            <p>« Le seul moyen de faire du bon travail est d'aimer ce que vous faites. »</p>
+            <cite>— Steve Jobs</cite>
+          </blockquote>
+        </div>
       </div>
+    </section>
 
+    <!-- ================= Réalisations ================= -->
+    <section class="section" id="realisations">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Réalisations</p>
+          <h2>Avant, après : nos chantiers parlent pour nous</h2>
+          <p>Quelques projets récents menés à Paris et en région parisienne.</p>
+        </div>
 
-
-<!---------------------------------------------------------------- galery section start --------------------------------------------------------------------->
-
- 
-<ul class="card-list">
-	
-	<li class="card">
-		<div class="card-image">
-			<img src="img/chantier (9).jpg" alt="Chantier et rénovation" />
-    </div> 
-		<div class="card-description" >
-			<h2>Chantier 1 - Avant</h2>
-			<p>Paris</p>
-    </div>
-	</li>
-  <li class="card">
-		<div class="card-image">
-			<img src="img/chantier (12).jpg" alt="Chantier et rénovation" />
-		</div>
-		<div class="card-description" >
-			<h2>Chantier 1 - Après</h2>
-			<p>Paris</p>
-    </div>
-	</li>
-  <li class="card">
-		<div class="card-image">
-			<img src="img/chantier (6).jpg" alt="Chantier et rénovation" />
-		</div>
-		<div class="card-description" >
-			<h2>Chantier 2 - Avant</h2>
-			<p>Paris</p>
-    </div>
-	</li>
-  <li class="card">
-		<div class="card-image">
-			<img src="img/chantier (7).jpg" alt="Chantier et rénovation" />
-		</div>
-		<div class="card-description" >
-			<h2>Chantier 2 - Après</h2>
-			<p>Paris</p>
-    </div>
-	</li>
-</ul>
-
-
-
-<!---------------------------------------------------------------- contact section start --------------------------------------------------------------------->
- 
-
-
-    <div class="container" id="contaact">
-        <div class="form">
-          <div class="contact-info">
-            <h3 class="title-contact">Voici nos coordonnées</h3>
-            <div class="info">
-              <div class="information">
-                <p>Paris, France</p><i class="fas fa-location-crosshairs"></i>
-              </div>
-              <div class="information">
-                <p>contact@ludovic.com</p>
-              </div>
+        <div class="before-after">
+          <article class="project" data-reveal>
+            <div class="project__images">
+              <figure>
+                <img src="assets/img/chantier-09-640.webp" width="640" height="853" alt="Chantier 1 avant travaux" loading="lazy">
+                <figcaption>Avant</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/img/chantier-12-640.webp" width="640" height="853" alt="Chantier 1 après travaux" loading="lazy">
+                <figcaption>Après</figcaption>
+              </figure>
             </div>
-  
-            <div class="social-media">
-              <p>Voici nos réseaux, vous pouvez nous suivre ici aussi :</p>
-              <div class="social-icons">
-                <a href="https://www.linkedin.com/in/prasath-thamboo/">
-                  <i class="fab fa-linkedin-in"></i>
+            <div class="project__meta">
+              <h3>Chantier n°1</h3>
+              <span><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg> Paris</span>
+            </div>
+          </article>
+
+          <article class="project" data-reveal style="--reveal-delay:.1s">
+            <div class="project__images">
+              <figure>
+                <img src="assets/img/chantier-07-640.webp" width="640" height="853" alt="Chantier 2 avant travaux : pose du carrelage en cours" loading="lazy">
+                <figcaption>Avant</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/img/chantier-06-640.webp" width="640" height="844" alt="Chantier 2 après travaux : chambre sous combles terminée" loading="lazy">
+                <figcaption>Après</figcaption>
+              </figure>
+            </div>
+            <div class="project__meta">
+              <h3>Chantier n°2</h3>
+              <span><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg> Paris</span>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="gallery__title" data-reveal>En cours de chantier</h3>
+        <!-- Pour ajouter une photo : dupliquer un bouton .gallery__item (data-full = grande version) -->
+        <div class="gallery" data-gallery>
+          <button class="gallery__item" type="button" data-full="assets/img/chantier-03-1280.webp"><img src="assets/img/chantier-03-640.webp" width="640" height="853" alt="Isolation de combles avec fenêtre de toit" loading="lazy"></button>
+          <button class="gallery__item" type="button" data-full="assets/img/chantier-02-1280.webp"><img src="assets/img/chantier-02-640.webp" width="640" height="480" alt="Pièce en cours de rénovation" loading="lazy"></button>
+          <button class="gallery__item" type="button" data-full="assets/img/chantier-04-1280.webp"><img src="assets/img/chantier-04-640.webp" width="640" height="853" alt="Pose de plaques de plâtre hydrofuges sous combles" loading="lazy"></button>
+          <button class="gallery__item" type="button" data-full="assets/img/chantier-11-1280.webp"><img src="assets/img/chantier-11-640.webp" width="640" height="853" alt="Pièce avec mur en parement pierre" loading="lazy"></button>
+          <button class="gallery__item" type="button" data-full="assets/img/chantier-05-1280.webp"><img src="assets/img/chantier-05-640.webp" width="640" height="853" alt="Combles en cours d'aménagement" loading="lazy"></button>
+          <button class="gallery__item" type="button" data-full="assets/img/chantier-08-1280.webp"><img src="assets/img/chantier-08-640.webp" width="640" height="853" alt="Pose de carrelage sous combles" loading="lazy"></button>
+          <button class="gallery__item" type="button" data-full="assets/img/chantier-14-1280.webp"><img src="assets/img/chantier-14-640.webp" width="640" height="853" alt="Muret extérieur en finition" loading="lazy"></button>
+          <button class="gallery__item" type="button" data-full="assets/img/chantier-01-1280.webp"><img src="assets/img/chantier-01-640.webp" width="640" height="853" alt="Combles en cours de préparation" loading="lazy"></button>
+          <button class="gallery__item" type="button" data-full="assets/img/chantier-10-1280.webp"><img src="assets/img/chantier-10-640.webp" width="640" height="853" alt="Pose d'un revêtement de sol" loading="lazy"></button>
+          <button class="gallery__item" type="button" data-full="assets/img/chantier-15-1280.webp"><img src="assets/img/chantier-15-640.webp" width="640" height="853" alt="Combles avec papier peint en cours de dépose" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Conseils ================= -->
+    <section class="section section--alt" id="conseils">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow">Conseils</p>
+          <h2>Nos idées pour votre prochain projet</h2>
+          <p>Combles, intérieur, extérieur : quelques pistes pour bien préparer vos travaux.</p>
+        </div>
+
+        <!-- Chaque article est une carte autonome : le texte complet s'ouvre dans une fenêtre. -->
+        <div class="articles">
+          <article class="article-card" data-reveal data-article>
+            <div class="article-card__media"><img src="assets/img/23-640.webp" width="640" height="640" alt="Charpente de combles à aménager" loading="lazy"></div>
+            <div class="article-card__content">
+              <span class="article-card__tag">Combles</span>
+              <h3>Pourquoi ne pas transformer votre grenier en espace de vie ?</h3>
+              <div class="article-card__text">
+                <p>L'aménagement des combles est une solution idéale pour agrandir votre maison sans avoir à déménager. En transformant cet espace souvent sous-utilisé, vous pouvez créer une nouvelle pièce à vivre, une chambre supplémentaire, un bureau ou même une salle de jeux.</p>
+                <p>Non seulement cela ajoute de la valeur à votre propriété, mais cela vous offre également un confort accru et une meilleure utilisation de l'espace disponible. Découvrez comment nous pouvons vous aider à réaliser ce projet et à optimiser chaque mètre carré de votre grenier.</p>
+              </div>
+              <button class="link-arrow" type="button" data-article-open>Lire l'article <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="article-card" data-reveal style="--reveal-delay:.1s" data-article>
+            <div class="article-card__media"><img src="assets/img/renov1-640.webp" width="640" height="376" alt="Combles lumineux prêts à être aménagés" loading="lazy"></div>
+            <div class="article-card__content">
+              <span class="article-card__tag">Combles</span>
+              <h3>Maximiser l'espace de vos combles sans exploser le budget</h3>
+              <div class="article-card__text">
+                <p>Aménager vos combles peut sembler un défi, mais avec une planification minutieuse et des solutions adaptées, c'est tout à fait réalisable. En choisissant des matériaux de qualité et en optimisant l'agencement, vous pouvez créer un espace fonctionnel et esthétique sans dépasser votre budget.</p>
+                <p>Nos conseils vous guideront à chaque étape, de la conception à la réalisation, pour que votre projet soit une réussite. Imaginez transformer votre grenier poussiéreux en un havre de paix lumineux et accueillant.</p>
+              </div>
+              <button class="link-arrow" type="button" data-article-open>Lire l'article <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="article-card" data-reveal style="--reveal-delay:.2s" data-article>
+            <div class="article-card__media"><img src="assets/img/a-640.webp" width="640" height="640" alt="Cuisine blanche moderne" loading="lazy"></div>
+            <div class="article-card__content">
+              <span class="article-card__tag">Intérieur</span>
+              <h3>Transformer votre intérieur en un espace moderne et fonctionnel</h3>
+              <div class="article-card__text">
+                <p>La rénovation intérieure est bien plus qu'un simple changement de décoration : c'est l'occasion de repenser entièrement votre espace de vie. En modernisant votre intérieur, vous améliorez l'esthétique de votre maison tout en optimisant son fonctionnement.</p>
+                <p>Ajout de nouvelles pièces, amélioration de l'éclairage, solutions de rangement intelligentes : chaque détail compte. Nous vous accompagnons pour transformer vos idées en réalité, dans le respect de votre budget et de vos attentes.</p>
+              </div>
+              <button class="link-arrow" type="button" data-article-open>Lire l'article <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="article-card" data-reveal data-article>
+            <div class="article-card__media"><img src="assets/img/gez-640.webp" width="640" height="640" alt="Pièce rénovée avec parquet et portes en bois" loading="lazy"></div>
+            <div class="article-card__content">
+              <span class="article-card__tag">Intérieur</span>
+              <h3>Pourquoi la rénovation intérieure valorise votre maison</h3>
+              <div class="article-card__text">
+                <p>La rénovation intérieure ne se limite pas à l'amélioration de l'apparence de votre maison : elle contribue également à augmenter sa valeur. Un intérieur modernisé est plus agréable à vivre et attire davantage d'acheteurs si vous envisagez de vendre.</p>
+                <p>Des matériaux de qualité, une conception bien pensée et des finitions soignées font toute la différence. Nous vous guidons de la planification à la réalisation, pour un résultat qui dépasse vos attentes.</p>
+              </div>
+              <button class="link-arrow" type="button" data-article-open>Lire l'article <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="article-card" data-reveal style="--reveal-delay:.1s" data-article>
+            <div class="article-card__media"><img src="assets/img/21-640.webp" width="640" height="640" alt="Ouverture d'une maison vers le jardin" loading="lazy"></div>
+            <div class="article-card__content">
+              <span class="article-card__tag">Extérieur</span>
+              <h3>Faire de votre jardin un véritable havre de paix</h3>
+              <div class="article-card__text">
+                <p>L'aménagement extérieur est l'occasion de créer un espace de vie supplémentaire qui reflète votre style et vos besoins. En transformant votre jardin, vous embellissez votre propriété et créez un lieu de détente et de convivialité.</p>
+                <p>Terrasses, pergolas, plantations ou éclairages extérieurs : chaque élément contribue à l'harmonie de votre espace. Un jardin bien pensé devient une véritable extension de votre maison.</p>
+              </div>
+              <button class="link-arrow" type="button" data-article-open>Lire l'article <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+            </div>
+          </article>
+
+          <article class="article-card" data-reveal style="--reveal-delay:.2s" data-article>
+            <div class="article-card__media"><img src="assets/img/renov4-640.webp" width="640" height="480" alt="Façade d'immeuble en rénovation" loading="lazy"></div>
+            <div class="article-card__content">
+              <span class="article-card__tag">Extérieur</span>
+              <h3>Pourquoi rénover l'extérieur de votre propriété</h3>
+              <div class="article-card__text">
+                <p>La rénovation extérieure ne se limite pas à l'apparence de votre maison : elle augmente aussi sa valeur. Une propriété modernisée est plus attrayante, pour vous comme pour de futurs acheteurs.</p>
+                <p>Matériaux de qualité, conception soignée et finitions impeccables : nous vous accompagnons de la planification à la réalisation, pour un extérieur pensé pour votre confort et votre plaisir.</p>
+              </div>
+              <button class="link-arrow" type="button" data-article-open>Lire l'article <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Contact ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact" data-reveal>
+          <div class="contact__info">
+            <div>
+              <p class="eyebrow">Contact</p>
+              <h2>Parlons de votre projet</h2>
+            </div>
+            <p>Décrivez-nous vos travaux : nous revenons vers vous rapidement pour en discuter et établir un devis.</p>
+            <ul class="contact__list">
+              <li>
+                <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg></span>
+                <span><small>Zone d'intervention</small>Paris, France</span>
+              </li>
+              <li>
+                <a href="mailto:contact@ludovic.com">
+                  <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg></span>
+                  <span><small>E-mail</small>contact@ludovic.com</span>
                 </a>
-              </div>
+              </li>
+              <li>
+                <a href="https://fr.linkedin.com/company/Ludovic" target="_blank" rel="noopener">
+                  <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg></span>
+                  <span><small>Réseaux</small>Suivez-nous sur LinkedIn</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact__form" action="https://formspree.io/f/manynqvp" method="POST" data-contact-form novalidate>
+            <div class="field">
+              <label for="name">Nom et prénom</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
             </div>
-          </div>
-  
-          <div class="contact-form">  
-            <form action="https://formspree.io/f/manynqvp" autocomplete="off" method="POST">
-              <h3 class="title-contact">Contact</h3>
-              <div class="input-container">
-                <input type="text" name="name" class="input" />
-                <label for="" id="conp4">Nom/Prénom</label>
-                <span>Username</span>
-              </div>
-              <div class="input-container">
-                <input type="email" name="email" class="input" />
-                <label for="">Email</label>
-                <span>Email</span>
-              </div>
-              <div class="input-container">
-                <input type="tel" name="phone" class="input" />
-                <label for="">Téléphone</label>
-                <span>Phone</span>
-              </div>
-              <div class="input-container textarea">
-                <textarea name="message" class="input"></textarea>
-                <label for="">Message</label>
-                <span>Message</span>
-              </div>
-                <button type="submit" class="btn">Envoyer</button>
-            </form>
-          </div>
+            <div class="field">
+              <label for="phone">Téléphone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel">
+            </div>
+            <div class="field field--full">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field field--full">
+              <label for="message">Votre projet</label>
+              <textarea id="message" name="message" required placeholder="Type de travaux, surface, délais souhaités…"></textarea>
+            </div>
+            <!-- Champ piège anti-spam (invisible pour les humains) -->
+            <input class="honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+            <button class="btn btn--primary btn--block" type="submit">
+              Envoyer ma demande
+              <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </button>
+            <p class="field__hint">Vos données sont uniquement utilisées pour répondre à votre demande. <a href="mention.html#donnees">En savoir plus</a>.</p>
+          </form>
         </div>
       </div>
+    </section>
+  </main>
 
-
-      
-
-    <!---------------------------------------------------------------- logo section start --------------------------------------------------------------------
-
-
-
-
-
-      <div class="logos">
-        <div class="logos-slide">          
-          <img src="img/logo.png" />
-          <img src="img/logo.png" />
-          <img src="img/logo.png" />
-          <img src="img/logo.png" />
-          <img src="img/logo.png" />
-          <img src="img/logo.png" />
-          <img src="img/logo.png" />
-          <img src="img/logo.png" />
-          <img src="img/logo.png" />
-          <img src="img/logo.png" />
+  <!-- ================= Pied de page ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="brand" href="#accueil">
+            <img src="assets/img/logo-ludo-640.webp" alt="" width="40" height="40">
+            <span class="brand__name">Ludovic Lemaire <small>Rénovation</small></span>
+          </a>
+          <p class="site-footer__about">Aménagement de combles, rénovation intérieure et extérieure à Paris.</p>
         </div>
-      </div>           ------------------->
-
-
-
-
-    <!---------------------------------------------------------------- footer section start --------------------------------------------------------------------->
-
-
-
-
-
-      <footer class="footer">
-        <div class="containeer">
-            <div class="row">
-                <div class="footer-col">
-                    <div class="img"><img src="img/logo.png" alt="logo"></div>
-                    <p id="foo1"></p> </br> </br> 
-                    <div class="social-links">
-                        <a href="https://fr.linkedin.com/company/Ludovic"><i class="fab fa-linkedin-in"></i></a>
-                    </div>
-                </div>
-                <div class="footer-col">
-                    <h4>Menu</h4>
-                    <ul class="menu">
-                        <li><a href="#home"><i class="fas fa-home"></i> Accueil</a></li>
-                        <li><a href="#apropos" >A propos</a></li>
-                        <li><a href="#blog" >Blog</a></li>
-                        <li><a href="#projet" >Projets</a></li>
-                        <li><a href="#services" >Services</a></li>
-                        <li><a href="#contact" >Contact</a></li>
-                   </ul>
-                </div>
-                <div class="footer-col">
-                    <h4 id="footitle2">Liens importants</h4>
-                    <ul>
-                        <li><a href="mention.html" class="mention-footer">Mention légale</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4 id="footitle3"> Copyright 2025</h4>
-                    <p>LUDOVIC LEMAIRE</p>
-                </div>
-            </div>
+        <div>
+          <h3>Navigation</h3>
+          <ul role="list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#a-propos">À propos</a></li>
+            <li><a href="#realisations">Réalisations</a></li>
+            <li><a href="#conseils">Conseils</a></li>
+          </ul>
         </div>
-   </footer>
+        <div>
+          <h3>Contact</h3>
+          <ul role="list">
+            <li><a href="mailto:contact@ludovic.com"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg> contact@ludovic.com</a></li>
+            <li><a href="https://fr.linkedin.com/company/Ludovic" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg> LinkedIn</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Informations</h3>
+          <ul role="list">
+            <li><a href="mention.html">Mentions légales</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2025</span> Ludovic Lemaire. Tous droits réservés.</p>
+        <p>Rénovation intérieure &amp; extérieure</p>
+      </div>
+    </div>
+  </footer>
 
-    <script src="script.js"></script>
+  <!-- ================= Éléments flottants & modales ================= -->
+  <button class="back-to-top" type="button" data-back-to-top>
+    <span class="visually-hidden">Revenir en haut de la page</span>
+    <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"/></svg>
+  </button>
 
+  <div class="cookie-notice" role="region" aria-label="Information cookies" data-cookie-notice hidden>
+    <p>Nous utilisons des cookies pour vous offrir une meilleure expérience de navigation.</p>
+    <div class="cookie-notice__actions">
+      <button class="btn btn--primary" type="button" data-cookie-accept>J'ai compris</button>
+      <a href="mention.html#cookies">En savoir plus</a>
+    </div>
+  </div>
+
+  <dialog class="dialog" data-article-dialog aria-labelledby="article-dialog-title">
+    <button class="dialog__close" type="button" data-dialog-close>
+      <span class="visually-hidden">Fermer</span>
+      <svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg>
+    </button>
+    <div class="dialog__media"><img src="" alt="" data-article-dialog-image></div>
+    <div class="dialog__body">
+      <p class="article-card__tag" data-article-dialog-tag></p>
+      <h2 id="article-dialog-title" data-article-dialog-title></h2>
+      <div class="prose-content" data-article-dialog-content></div>
+    </div>
+  </dialog>
+
+  <dialog class="dialog lightbox" data-lightbox aria-label="Visionneuse de photos">
+    <button class="dialog__close" type="button" data-dialog-close>
+      <span class="visually-hidden">Fermer</span>
+      <svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev>
+      <span class="visually-hidden">Photo précédente</span>
+      <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="" data-lightbox-image>
+      <figcaption data-lightbox-caption></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-next>
+      <span class="visually-hidden">Photo suivante</span>
+      <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
+    </button>
+  </dialog>
 </body>
 </html>
